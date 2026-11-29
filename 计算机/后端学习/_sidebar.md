@@ -3,10 +3,13 @@
     - [_AuthArchitecture](AuthArchitecture/_AuthArchitecture.md)
     - [ABAC](AuthArchitecture/ABAC.md)
     - [DAC](AuthArchitecture/DAC.md)
+    - [DPoP](AuthArchitecture/DPoP.md)
     - [Kerberos](AuthArchitecture/Kerberos.md)
     - [MAC](AuthArchitecture/MAC.md)
     - [OAuth](AuthArchitecture/OAuth.md)
     - [RBAC](AuthArchitecture/RBAC.md)
+    - [Windows与macOS的不可导出设备密钥](AuthArchitecture/Windows%E4%B8%8EmacOS%E7%9A%84%E4%B8%8D%E5%8F%AF%E5%AF%BC%E5%87%BA%E8%AE%BE%E5%A4%87%E5%AF%86%E9%92%A5.md)
+    - [基于DPoP的设备绑定登录](AuthArchitecture/%E5%9F%BA%E4%BA%8EDPoP%E7%9A%84%E8%AE%BE%E5%A4%87%E7%BB%91%E5%AE%9A%E7%99%BB%E5%BD%95.md)
 - JUnit
     - [_JUnit](JUnit/_JUnit.md)
     - [assert](JUnit/assert.md)

@@ -672,10 +672,13 @@
         - [_AuthArchitecture](后端学习/AuthArchitecture/_AuthArchitecture.md)
         - [ABAC](后端学习/AuthArchitecture/ABAC.md)
         - [DAC](后端学习/AuthArchitecture/DAC.md)
+        - [DPoP](后端学习/AuthArchitecture/DPoP.md)
         - [Kerberos](后端学习/AuthArchitecture/Kerberos.md)
         - [MAC](后端学习/AuthArchitecture/MAC.md)
         - [OAuth](后端学习/AuthArchitecture/OAuth.md)
         - [RBAC](后端学习/AuthArchitecture/RBAC.md)
+        - [Windows与macOS的不可导出设备密钥](后端学习/AuthArchitecture/Windows%E4%B8%8EmacOS%E7%9A%84%E4%B8%8D%E5%8F%AF%E5%AF%BC%E5%87%BA%E8%AE%BE%E5%A4%87%E5%AF%86%E9%92%A5.md)
+        - [基于DPoP的设备绑定登录](后端学习/AuthArchitecture/%E5%9F%BA%E4%BA%8EDPoP%E7%9A%84%E8%AE%BE%E5%A4%87%E7%BB%91%E5%AE%9A%E7%99%BB%E5%BD%95.md)
     - JUnit
         - [_JUnit](后端学习/JUnit/_JUnit.md)
         - [assert](后端学习/JUnit/assert.md)
